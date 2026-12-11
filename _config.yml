@@ -1,0 +1,13 @@
+title: Paul
+description: Cybersecurity writeups and labs.
+url: "https://itsjj9999.github.io"
+baseurl: ""
+theme: minima
+github_username: itsjj9999
+header_pages:
+  - about.md
+  - writeups.md
+  - labs.md
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
